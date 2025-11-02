@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rick Azevedo — Vida Além do Trabalho</title>
+  <meta name="description" content="Site oficial de campanha e mandato de Rick Azevedo. Propostas, notícias, vídeos e formas de contato." />
+
+  <!-- TailwindCSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0b0b0b',
+              white: '#ffffff',
+              yellow: '#F2C300',
+              gray: '#111215',
+              purple: '#5B5BD6'
+            }
+          },
+          fontFamily: {
+            display: ['Inter','system-ui','Segoe UI','Roboto','Helvetica','Arial','sans-serif'],
+            body: ['Inter','system-ui','Segoe UI','Roboto','Helvetica','Arial','sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body class="bg-brand-black text-brand-white font-body antialiased selection:bg-brand-yellow selection:text-brand-black">
+  <!-- NAV -->
+    <header id="top" class="sticky top-0 z-50 backdrop-blur bg-brand-black/70 border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    
+    <!-- Agrupando imagem + nome/texto com flex -->
+    <a href="#top" class="flex items-center gap-3">
+      <img src="img/xRFpXK8i_400x400.jpg" alt="Rick Azevedo" class="h-9 w-9 rounded-xl object-cover" />
+      <div class="leading-tight">  
+        <p class="font-extrabold tracking-tight text-lg">Rick Azevedo</p>
+        <p class="text-xs text-white/70 -mt-1">Vida Além do Trabalho</p>
+      </div>
+    </a>
+
+    <!-- restante do header (nav, botões, etc) -->
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#planos" class="nav-link">Propostas</a>
+      <a href="#noticias" class="nav-link">Notícias</a>
+      <a href="#videos" class="nav-link">Vídeos</a>
+      <a href="#depoimentos" class="nav-link">Depoimentos</a>
+      <a href="#galeria" class="nav-link">Galeria</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </nav>
+
+    <a href="#planos" class="hidden md:inline-flex btn btn--primary">Ver Propostas</a>
+
+  </div>
+</header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-brand-black via-brand-gray to-brand-black"></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+          Inovação, Dignidade e <span class="text-brand-yellow">Tempo de Vida</span> para quem trabalha
+        </h1>
+        <p class="mt-4 text-white/80 text-lg max-w-xl">
+          Mandato participativo para combater jornadas exaustivas como o 6×1, defender a redução da jornada e colocar as pessoas no centro.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#planos" class="btn btn--primary">Conheça as propostas</a>
+          <a href="#sobre" class="btn btn--ghost">Quem é Rick</a>
+          <a href="#contato" class="btn btn--outline">Fale com a equipe</a>
+        </div>
+      </div>
+      <div class="relative">
+        <img src="img/SnapInsta.to_518814559_18393635998143329_4447004043127240837_n.jpg" alt="Cidade do Rio" class="rounded-3xl shadow-xl border border-white/10">
+        <div class="absolute -bottom-6 -left-6 h-28 w-28 rounded-2xl bg-brand-yellow blur-xl opacity-60 pointer-events-none"></div>
+        <div class="absolute -top-6 -right-6 h-28 w-28 rounded-2xl bg-brand-yellow blur-2xl opacity-40 pointer-events-none"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="grid lg:grid-cols-3 gap-10 items-start">
+        <div class="lg:col-span-2">
+          <h2 class="section-title">Quem é <span class="text-brand-yellow">Rick Azevedo</span></h2>
+          <p class="mt-4 text-white/80">
+            <strong>Nome civil:</strong> Ricardo Cardoso Azevedo. Nascido em 15/11/1993, natural de Dianópolis (TO). Filiado ao PSOL. Em 2024 foi eleito vereador do Rio de Janeiro com 29.364 votos.
+          </p>
+          <p class="mt-3 text-white/80">
+            Antes de entrar para a política, Rick ganhou visibilidade ao denunciar a lógica de jornadas exaustivas, como o <strong>6×1</strong>, usando as redes para mobilizar trabalhadores e trabalhadoras.
+          </p>
+          <p class="mt-3 text-white/80">
+            Fundador do movimento <strong>Vida Além do Trabalho (VAT)</strong>, atua para influenciar leis e políticas que reduzam a jornada e valorizem a dignidade do trabalhador.
+          </p>
+
+          <div class="mt-8 grid sm:grid-cols-3 gap-4">
+            <div class="card">
+              <p class="text-3xl font-black text-brand-yellow">29.364</p>
+              <p class="text-sm text-white/70">votos em 2024</p>
+            </div>
+            <div class="card">
+              <p class="text-3xl font-black text-brand-yellow">6×1</p>
+              <p class="text-sm text-white/70">regime que combatemos</p>
+            </div>
+            <div class="card">
+              <p class="text-3xl font-black text-brand-yellow">VAT</p>
+              <p class="text-sm text-white/70">Vida Além do Trabalho</p>
+            </div>
+          </div>
+        </div>
+        <aside class="space-y-4">
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5">
+            <p class="text-sm text-white/70">Fontes</p>
+            <ul class="mt-2 text-sm list-disc list-inside space-y-2">
+              <li><a class="link" href="https://camara.rio/vereadores/rick-azevedo" target="_blank" rel="noopener">Câmara Rio</a></li>
+              <li><a class="link" href="https://pt.wikipedia.org/wiki/Rick_Azevedo" target="_blank" rel="noopener">Wikipédia</a></li>
+              <li><a class="link" href="https://www.brasildefato.com.br/2025/01/16/no-rio-de-janeiro-pl-de-rick-azevedo-psol-proibe-escala-6x1-em-contratacoes-da-administracao-publica" target="_blank" rel="noopener">Brasil de Fato</a></li>
+              <li><a class="link" href="https://www.cnnbrasil.com.br/politica/quem-e-rick-azevedo-vereador-eleito-que-fundou-movimento-contra-escala-6x1/" target="_blank" rel="noopener">CNN Brasil</a></li>
+            </ul>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5">
+            <p class="font-semibold">Se Atualize - Já!!</p>
+            <p class="text-sm text-white/70">Projetos De Lei, Assinar Petição e nosso canal do WhatsApp.</p>
+            <a href="https://beacons.ai/rickazzevedo" class="mt-3 btn btn--outline w-full justify-center">Fale Comigo</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS (substitui carrossel) - igual à 4ª imagem -->
+  <section id="planos" class="py-20 bg-brand-gray/40 border-y border-white/10">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="section-title text-center">O que farei como <span class="text-brand-yellow">Vereador</span></h2>
+      <p class="text-center text-white/70 mt-2">Objetivos claros, metas mensuráveis e fiscalização permanente.</p>
+      <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div class="plan-card">
+          <div class="plan-emoji">🧭</div>
+          <div>
+            <h3 class="plan-title">Plataforma Voz do Povo</h3>
+            <p class="plan-text">Aplicativo para demandas cidadãs com retorno rastreável.</p>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-emoji">⚖️</div>
+          <div>
+            <h3 class="plan-title">Leis que Representam</h3>
+            <p class="plan-text">Projetos conectados à realidade de quem trabalha e empreende.</p>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-emoji">🔎</div>
+          <div>
+            <h3 class="plan-title">Fiscalização Transparente</h3>
+            <p class="plan-text">Painéis abertos com relatórios e auditoria cidadã.</p>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-emoji">🛡️</div>
+          <div>
+            <h3 class="plan-title">Proteção à Infância</h3>
+            <p class="plan-text">Rede de suporte integrada a escolas e famílias.</p>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-emoji">♀️</div>
+          <div>
+            <h3 class="plan-title">Segurança da Mulher</h3>
+            <p class="plan-text">Aprimorar protocolos e canais de denúncia.</p>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-emoji">🧠</div>
+          <div>
+            <h3 class="plan-title">Saúde Mental</h3>
+            <p class="plan-text">Ampliação de CAPS e cuidado multiprofissional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTÍCIAS (como a 2ª imagem, com cards claros) -->
+  <section id="noticias" class="py-20 bg-black text-grey">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-center text-brand-purple font-extrabold text-2xl">Notícias</h2>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <article class="news-light">
+          <img src="img/infliuencia.png" class="news-img" alt="Reunião">
+          <div class="p-5">
+            <h3 class="news-title-light">Com pouca verba, e muita força da internet</h3>
+            <p class="news-text-light">Rick Azevedo foi quem menos recebeu dinheiro para a campanha, mas foi o vereador mais votado do PSOL.</p>
+            <a class="news-link" href="https://oglobo.globo.com/rio/noticia/2024/10/10/conheca-rick-azevedo-tiktoker-foi-quem-menos-recebeu-dinheiro-para-a-campanha-mas-foi-o-vereador-mais-votado-do-psol.ghtml">Ler mais</a>
+          </div>
+        </article>
+        <article class="news-light">
+          <img src="img/fim-escala.webp" class="news-img" alt="Comunidade">
+          <div class="p-5">
+            <h3 class="news-title-light">Com uma revolta, gerou uma revolução</h3>
+            <p class="news-text-light">Com apoio popular e engajamento nas redes, o Movimento VAT pressiona por uma nova jornada de trabalho no Brasil..</p>
+            <a class="news-link" href="https://exame.com/carreira/de-desabafo-no-tik-tok-a-movimento-nacional-como-comecou-a-campanha-contra-a-escala-6x1/">Ler mais</a>
+          </div>
+        </article>
+        <article class="news-light">
+          <img src="img/img20241112192642183-1-768x473.jpg" class="news-img" alt="Legislativo">
+          <div class="p-5">
+            <h3 class="news-title-light">PL contra 6×1 avança nas comissões, e entra em debate</h3>
+            <p class="news-text-light">O texto, que estabelece jornada de quatro dias por semana e três de descanso</p>
+            <a class="news-link" href="https://www.camara.leg.br/noticias/1110526-proposta-de-reducao-da-jornada-de-trabalho-e-fim-da-escala-6x1-gera-debates-no-plenario-da-camara/">Ler mais</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS EM VÍDEO -->
+  <section id="depoimentos" class="py-20 bg-brand-gray/40 border-y border-white/10">
+    <div class="mx-auto max-w-7xl px-3">
+      <div class="flex items-end justify-between gap-6">
+        <h2 class="section-title">Depoimentos em <span class="text-brand-yellow">Vídeo</span></h2>
+      </div>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <article class="video-card">
+          <video class="video" controls preload="metadata" poster="img/495564029_1232138238270432_8682175922882024830_n.jpg">
+            <source src="video/fim da escala 6X1.mp4" type="video/mp4">
+          </video>
+          <div class="p-4">
+            <p class="text-sm text-white/80">Erica Hilton · Deputada Federal </p>
+            <p class="text-xs text-white/60 mt-1">Erika Hilton presidiu uma comissão que debate a redução da jornada de trabalho e a extinção dessa escala desumana</p>
+          </div>
+        </article>
+        <article class="video-card">
+          <video class="video" controls preload="metadata" poster="img/gabri.png">
+            <source src="video/PELO FIM DA JORNADA.mp4" type="video/mp4">
+          </video>
+          <div class="p-4">
+            <p class="text-sm text-white/80">Gabriela · Deputada</p>
+            <p class="text-xs text-white/60 mt-1">“Tempo de planejamento e descanso melhora a educação.”</p>
+          </div>
+        </article>
+        <article class="video-card">
+          <video class="video" controls preload="metadata" poster="img/images 3.webp">
+            <source src="video/gov 6x1.mp4" type="video/mp4">
+          </video>
+          <div class="p-4">
+            <p class="text-sm text-white/80">Governo Federal</p>
+            <p class="text-xs text-white/60 mt-1">“Governo Federal em apoio ao fim da clt como conhecemos”</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- GALERIA -->
+  <section id="galeria" class="py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="section-title">Galeria</h2>
+      <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img class="gal-img" src="img/imagem 1.jpg" alt="Foto 1">
+        <img class="gal-img" src="img/imagem 2.jpg" alt="Foto 2">
+        <img class="gal-img" src="img/c6c20aeb-efbf-4abe-b503-4c6c2824912e.jpg" alt="Foto 3">
+        <img class="gal-img" src="img/5c76e84d-af5a-4167-88b4-4bab910b45d3.jpg" alt="Foto 4">
+        <img class="gal-img" src="img/82904221-ff39-4f7a-98dd-91c9f97c3eaf.jpg" alt="Foto 5">
+        <img class="gal-img" src="img/1da82cf0-29d5-434b-8292-2bb390aca8ce.jpg" alt="Foto 6">
+        <img class="gal-img" src="img/ce2d07a8-4bc0-4908-bc7e-9052d4a13dc8.jpg" alt="Foto 7">
+        <img class="gal-img" src="img/f53b7af6-9a0c-446c-b3ef-42e187e6e720.jpg" alt="Foto 8">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+ <section id="contato" class="py-16">
+  <div class="max-w-xl mx-auto px-4">
+
+    <h2 class="text-2xl font-bold mb-6 text-white">Entre em Contato</h2>
+
+    <form id="contatoForm" class="space-y-4">
+      <div>
+        <label class="block text-sm font-medium text-white">Nome</label>
+        <input id="nome" type="text" class="w-full p-2 rounded-md bg-neutral-900 border border-neutral-700" required>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-white">E-mail</label>
+        <input id="email" type="email" class="w-full p-2 rounded-md bg-neutral-900 border border-neutral-700" required>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-white">Mensagem</label>
+        <textarea id="mensagem" rows="4" class="w-full p-2 rounded-md bg-neutral-900 border border-neutral-700" required></textarea>
+      </div>
+
+      <button type="submit" class="px-4 py-3 rounded-lg bg-yellow-500 text-black font-semibold hover:bg-yellow-400 w-full">
+        Enviar pelo WhatsApp
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<script>
+document.getElementById("contatoForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const nome = document.getElementById("nome").value;
+  const email = document.getElementById("email").value;
+  const mensagem = document.getElementById("mensagem").value;
+
+  const telefone = "5521987161921"; 
+  const texto = `Olá!%0A%0A*Nome:* ${nome}%0A*E-mail:* ${email}%0A*Mensagem:* ${mensagem}`;
+  const url = `https://wa.me/${telefone}?text=${texto}`;
+
+  window.open(url, "_blank");
+});
+</script>
+
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="flex items-center gap-3">
+          <p class="font-extrabold">Rick Azevedo</p>
+        </div>
+        <p class="mt-3 text-sm text-white/70">© <span id="year"></span> Todos os direitos reservados.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Navegue</p>
+        <ul class="mt-3 text-sm space-y-2 text-white/70">
+          <li><a class="link" href="#sobre">Sobre</a></li>
+          <li><a class="link" href="#planos">Propostas</a></li>
+          <li><a class="link" href="#noticias">Notícias</a></li>
+          <li><a class="link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="link" href="#galeria">Galeria</a></li>
+          <li><a class="link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold">Contato</p>
+        <ul class="mt-3 text-sm space-y-2 text-white/70">
+          <li>rick.azevedo@camara.rj.gov.br</li>
+          <li>Praça Floriano, S/N - Cinelândia, Rio de Janeiro - RJ</li>
+          <li>CNPJ 56.528.501/0001-08</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
